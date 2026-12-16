@@ -24,7 +24,7 @@ button:hover{background:#1565c0}
 table{width:100%;border-collapse:collapse;margin-top:8px}
 td,th{padding:8px;border-bottom:1px solid #e3e8f0;text-align:left;font-size:15px}
 th{color:#0B3D91;width:40%}
-.docs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
 .doc{display:block;text-align:center;padding:14px 6px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;background:#0B3D91;color:#fff}
 .doc:hover{background:#1565c0}
 .doc.off{background:#d5dce8;color:#7286a3;pointer-events:none}
@@ -107,7 +107,7 @@ function ver(eco){
   '<tr><th>VIN</th><td>'+u.vin+'</td></tr>'+
   '<tr><th>PÓLIZA</th><td>'+(u.poliza||'—')+'</td></tr>'+
   '<tr><th>VIGENCIA PÓLIZA</th><td>'+(u.vigencia||'—')+'</td></tr></table>'+
-  '<div class="docs">'+docBtn(u.tieneTarjeta?u.tarjetaLink:'','TARJETA')+docBtn(u.polizaLink,'PÓLIZA')+docBtn(u.verifLink,'VERIFICACIÓN')+'</div>'+
+  '<div class="docs">'+docBtn(u.tieneTarjeta?u.tarjetaLink:'','TARJETA')+docBtn(u.polizaLink,'PÓLIZA')+docBtn(u.verifLink,'VERIFICACIÓN')+docBtn(u.fisicoLink,'FÍSICO-MECÁNICO')+'</div>'+
   '<button class="back" onclick="filtrar()">← Volver a resultados</button>';
 }
 </script></body></html>
