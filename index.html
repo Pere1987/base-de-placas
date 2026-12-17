@@ -144,7 +144,7 @@ function filtrar(){
   res.innerHTML=m.map(u=>'<div class="result" onclick="ver(\''+u.eco+'\')"><div><span class="eco">ECO '+u.eco+'</span><div class="vin">VIN '+u.vin+'</div></div><div class="pl">'+u.placa+'</div></div>').join('');
 }
 function docBtn(link,label){return link? '<a class="doc" href="'+link+'" target="_blank">'+label+'</a>' : '<span class="doc off">'+label+'<br>sin archivo</span>';}
-const FOTOS={"9519":6,"10701":6,"13481":6,"10962":6,"9517":6};
+const FOTOS={"9519":6,"10701":6,"13481":6,"10962":6,"9517":6,"13294":6,"13482":6,"9521":6,"13867":9,"11210":6,"9131":6,"13244":6};
 function fotosHtml(eco){const n=FOTOS[eco]||0; if(!n)return '<div class="fototit">FOTOS DE LA UNIDAD</div><p style="color:#888;margin:6px 0 0">Sin fotos cargadas</p>'; let h='<div class="fototit">FOTOS DE LA UNIDAD</div><div class="fotos">'; for(let i=1;i<=n;i++){const p='docs/fotos/'+eco+'/foto-'+i+'.jpg'; h+='<a href="'+p+'" target="_blank"><img src="'+p+'" alt="Foto '+i+'" loading="lazy"></a>';} return h+'</div>';}
 function ver(eco){
   const u=DATA.units.find(x=>x.eco===eco); if(!u)return;
