@@ -4,7 +4,9 @@
 <title>Base de Placas SETTEPI</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:system-ui,Arial,sans-serif;margin:0;background:#eef2f8;color:#14213d}
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#dfe7f2;color:#14213d}
+body::before{content:'';position:fixed;inset:0;background:url('fondo.jpg') center center/cover no-repeat;z-index:-2}
+body::after{content:'';position:fixed;inset:0;background:rgba(238,242,248,.78);z-index:-1}
 header{background:linear-gradient(90deg,#0B3D91,#1565c0);color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
 header .t{font-size:21px;font-weight:800;letter-spacing:.3px}
 header .s{font-size:12px;opacity:.85}
